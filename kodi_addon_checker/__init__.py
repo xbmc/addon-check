@@ -6,7 +6,7 @@
     See LICENSES/README.md for more information.
 """
 
-__version__ = "0.0.36"
+__version__ = "0.0.37"
 
 ValidKodiVersions = [
     "gotham",
@@ -19,4 +19,5 @@ ValidKodiVersions = [
     "nexus",
     "omega",
     "piers",
+    "q",
 ]
