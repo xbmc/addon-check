@@ -61,8 +61,8 @@ class Repository():
         try:
             response = self._session.get(path, timeout=(30, 30))
             response.raise_for_status()
-        except requests.exceptions.RequestException:
-            return
+        except requests.exceptions.RequestException as exc:
+            raise RuntimeError(f"Could not download the {version} add-on index from {path}: {exc}") from exc
         content = response.content
 
         if path.endswith('.gz'):
